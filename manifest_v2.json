@@ -3,8 +3,9 @@
     "id": "979894777520",
     "restype": "watchface",
     "name": "X 光手腕 WRIST ANATOMY",
-    "description": "WRIST ANATOMY_手腕的X光片_血管数字\n手环底下那块手腕照出来了, 动脉是小时, 静脉是分钟, \n玩耍一下想法为主, 自取.\n注意流速for电池\n目前支持小米手环 10 / 11（含 NFC）\n欢迎在小红书关注我 @叫我Brin就好。",
+    "description": "## 说明\n\n尝试模拟手环下面那块区域被 X 光照到的骨头, 动脉是小时, 静脉是分钟\n\n不过都是搞笑的, 血管其实也不是这么分布的\n\n可以观察一下血管里的流速, 流速跟着电量走, 是一个纯纯玩耍的表盘\n\n## 本次更新\n- 新增小米手环 9 Pro / 10 Pro、REDMI Watch 6\n- 新增 REDMI Watch 5: 静态版, 没有亮屏灌注、心跳脉冲和流速\n\n## 支持设备\n- 小米手环 10 / 11（含 NFC）\n- 小米手环 9 Pro / 10 Pro\n- REDMI Watch 6\n- REDMI Watch 5（静态版）\n\n动态效果在小红书, 欢迎关注我 **@叫我Brin就好**",
     "preview": [
+      "media/02c-preview-devices.png",
       "media/03-preview-product.png",
       "media/04-preview-wake.png",
       "media/05-preview-aod.png"
@@ -27,23 +28,43 @@
   ],
   "downloads": {
     "xmb10": {
-      "version": "0.0.0",
+      "version": "0.0.1",
       "file_name": "downloads/Wrist Anatomy.bin",
-      "versionCode": 0
+      "versionCode": 1
     },
     "xmb10nfc": {
-      "version": "0.0.0",
+      "version": "0.0.1",
       "file_name": "downloads/Wrist Anatomy.bin",
-      "versionCode": 0
+      "versionCode": 1
     },
     "xmb11": {
-      "version": "0.0.0",
+      "version": "0.0.1",
       "file_name": "downloads/Wrist Anatomy.bin",
-      "versionCode": 0
+      "versionCode": 1
     },
     "xmb11nfc": {
-      "version": "0.0.0",
+      "version": "0.0.1",
       "file_name": "downloads/Wrist Anatomy.bin",
+      "versionCode": 1
+    },
+    "xmb9p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Wrist Anatomy Pro.bin",
+      "versionCode": 0
+    },
+    "xmb10p": {
+      "version": "0.0.0",
+      "file_name": "downloads/Wrist Anatomy Pro.bin",
+      "versionCode": 0
+    },
+    "xmrw6": {
+      "version": "0.0.0",
+      "file_name": "downloads/Wrist Anatomy RW6.bin",
+      "versionCode": 0
+    },
+    "xmrw5": {
+      "version": "0.0.0",
+      "file_name": "downloads/Wrist Anatomy RW5.bin",
       "versionCode": 0
     }
   },
