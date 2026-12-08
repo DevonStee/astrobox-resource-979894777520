@@ -69,6 +69,12 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "X WRIST ANATOMY",
+        "description": "## Notes\n\nAn attempt to simulate the bones under the band area as if lit by an X-ray. The arteries are the hours and the veins are the minutes\n\nIt's all a joke though; blood vessels aren't actually laid out like this\n\nYou can watch the flow speed in the vessels; it follows the battery level. A face that's purely for fun\n\n## This update\n- Added Xiaomi Smart Band 9 Pro / 10 Pro, REDMI Watch 6\n- Added REDMI Watch 5: static version, without the screen-on perfusion, heartbeat pulse or flow\n\n## Supported devices\n- Xiaomi Smart Band 10 / 11 (incl. NFC)\n- Xiaomi Smart Band 9 Pro / 10 Pro\n- REDMI Watch 6\n- REDMI Watch 5 (static version)\n\nThe animated effects are on Xiaohongshu (RedNote); follow me **@叫我Brin就好**"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
